@@ -1,0 +1,50 @@
+#wrapper {
+    width: 750px;
+    margin: 20px auto;
+}
+
+#content {
+    padding: 20px;
+}
+
+#content h1 {
+    text-align: center;
+    font-weight: normal;
+    margin-bottom: 20px;
+    font-family: "Times New Roman", serif;
+}
+
+.block {
+    border: 1px solid #999;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.block h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-align: left;
+    font-family: "Times New Roman", serif;
+    font-size: 24px;
+    color: #0000cc;
+}
+
+.block p {
+    margin-bottom: 15px;
+    font: 16px/1.4 "Times New Roman", serif;
+    text-align: justify;
+}
+
+.block p.more {
+    text-align: right;
+    margin-bottom: 0;
+}
+
+.block p.more a {
+    text-decoration: none;
+    color: #0000cc;
+}
+
+.block p.more a:hover {
+    text-decoration: underline;
+}
